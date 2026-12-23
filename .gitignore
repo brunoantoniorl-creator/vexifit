@@ -1,0 +1,25 @@
+# Configuración privada y claves
+.env
+.env.*
+!.env.example
+!.env.sample
+*.jks
+*.keystore
+*.p12
+*.pem
+local.properties
+
+# Dependencias y archivos generados
+node_modules/
+.venv/
+.dart_tool/
+.gradle/
+.expo/
+.next/
+dist/
+build/
+coverage/
+*.log
+.DS_Store
+Thumbs.db
+/VexiFit-Codex.zip
